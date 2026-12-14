@@ -1,0 +1,23 @@
+# Keil 编译产物
+firmware/Objects/
+firmware/Listings/
+firmware/DebugConfig/
+*.axf
+*.hex
+*.o
+*.d
+*.crf
+*.dep
+*.bak
+*.sbr
+*.map
+*.htm
+build_log*.txt
+
+# Keil 用户配置文件（含个人路径）
+*.uvguix.*
+*.uvoptx
+
+# 系统文件
+Thumbs.db
+.DS_Store
