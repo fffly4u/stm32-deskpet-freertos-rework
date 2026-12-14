@@ -10,7 +10,6 @@
 #include "PowerDetection.h"
 #include "Led_Breathing.h"
 #include "Timer.h"
-#include "Buzzer.h"
 #include "freertos_tasks.h"
 
 /***************************************************************************************
@@ -38,7 +37,6 @@ int main(void)
     Voice_Init();          // 语音 USART1 初始化（9600）
     /* SU-03T 已弃用：关闭悬空的 PA10 接收中断，避免噪声灌入命令队列干扰演示 */
     USART_ITConfig(USART1, USART_IT_RXNE, DISABLE);
-    Buzzer_Init();         // 无源蜂鸣器 TIM4_CH1(PB6)：PWM 演奏简谱音乐
 
     /* 上电默认表情 */
     OLED_ShowImage(0, 0, 128, 64, Face_eyes);

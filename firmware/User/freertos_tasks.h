@@ -41,14 +41,10 @@ void Task_CommandParser(void *argument);   /* 高优先级：解析命令、更�
 void Task_Action(void *argument);          /* 中优先级：执行舵机动作序列 */
 void Task_Display(void *argument);         /* 低优先级：刷新 OLED 表情/电量 */
 void Task_Demo(void *argument);            /* 最低优先级：上电自动循环演示 */
-void Task_Music(void *argument);           /* 音乐播放：上电自动循环播放背景音乐 */
 
 /* 演示模式配置：把 DEMO_ENABLE 设为 0 即可关闭上电自动演示 */
 #define DEMO_ENABLE              1
 #define DEMO_IDLE_MS             5000     /* 每条演示指令的间隔（ms） */
-
-/* 音乐模式配置：DEMO 演示时用无源蜂鸣器(PB6)演奏简谱旋律 */
-#define MUSIC_ENABLE             1
 
 /* 提供给 main.c 调用：创建队列与全部任务 */
 void FreeRTOS_TaskInit(void);

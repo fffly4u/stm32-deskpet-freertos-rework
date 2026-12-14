@@ -819,26 +819,6 @@
               <FileType>5</FileType>
               <FilePath>.\HardWare\Voice.h</FilePath>
             </File>
-            <File>
-              <FileName>Buzzer.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\HardWare\Buzzer.c</FilePath>
-            </File>
-            <File>
-              <FileName>Buzzer.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\HardWare\Buzzer.h</FilePath>
-            </File>
-            <File>
-              <FileName>music_score.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\HardWare\music_score.c</FilePath>
-            </File>
-            <File>
-              <FileName>music_score.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\HardWare\music_score.h</FilePath>
-            </File>
           </Files>
         </Group>
         <Group>
